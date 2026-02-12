@@ -1,0 +1,17 @@
+body {
+    background: black;
+    color: #00ff00;
+    font-family: monospace;
+}
+
+.container {
+    padding: 20px;
+}
+
+#messages {
+    height: 200px;
+    overflow-y: auto;
+    border: 1px solid #00ff00;
+    margin: 10px 0;
+    padding: 10px;
+}
