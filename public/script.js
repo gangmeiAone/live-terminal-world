@@ -1,4 +1,5 @@
-const ws = new WebSocket(`ws://${location.host}`);
+const wsProtocol = location.protocol === "https:" ? "wss:" : "ws:";
+const ws = new WebSocket(`${wsProtocol}//${location.host}`);
 
 const statsDiv = document.getElementById("stats");
 const visitorsDiv = document.getElementById("visitors");
